@@ -1,0 +1,6 @@
+project: savantenvs/coal
+target: fuzz-narrowphase
+cmds:
+  - cmd: /mayhem/build-fuzz/bin/fuzz_narrowphase
+    libfuzzer: true
+    timeout: 10

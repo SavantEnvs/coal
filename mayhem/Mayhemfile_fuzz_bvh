@@ -1,0 +1,6 @@
+project: savantenvs/coal
+target: fuzz-bvh
+cmds:
+  - cmd: /mayhem/build-fuzz/bin/fuzz_bvh
+    libfuzzer: true
+    timeout: 10

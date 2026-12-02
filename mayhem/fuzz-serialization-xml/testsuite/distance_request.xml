@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<!DOCTYPE boost_serialization>
+<boost_serialization signature="serialization::archive" version="19">
+<value class_id="0" tracking_level="1" version="0" object_id="_0">
+	<base class_id="1" tracking_level="0" version="0">
+		<gjk_initial_guess>0</gjk_initial_guess>
+		<enable_cached_gjk_guess>0</enable_cached_gjk_guess>
+		<cached_gjk_guess class_id="2" tracking_level="0" version="0">
+			<data>
+				<item>1.00000000000000000e+00</item>
+				<item>0.00000000000000000e+00</item>
+				<item>0.00000000000000000e+00</item>
+			</data>
+		</cached_gjk_guess>
+		<cached_support_func_guess class_id="3" tracking_level="0" version="0">
+			<data>
+				<item>0</item>
+				<item>0</item>
+			</data>
+		</cached_support_func_guess>
+		<gjk_max_iterations>128</gjk_max_iterations>
+		<gjk_tolerance>9.99999999999999955e-07</gjk_tolerance>
+		<gjk_variant>0</gjk_variant>
+		<gjk_convergence_criterion>0</gjk_convergence_criterion>
+		<gjk_convergence_criterion_type>0</gjk_convergence_criterion_type>
+		<epa_max_iterations>64</epa_max_iterations>
+		<epa_tolerance>9.99999999999999955e-07</epa_tolerance>
+		<collision_distance_threshold>9.99999999999999980e-13</collision_distance_threshold>
+		<enable_timings>0</enable_timings>
+	</base>
+	<enable_nearest_points>1</enable_nearest_points>
+	<enable_signed_distance>1</enable_signed_distance>
+	<rel_err>0.00000000000000000e+00</rel_err>
+	<abs_err>0.00000000000000000e+00</abs_err>
+</value>
+</boost_serialization>
+

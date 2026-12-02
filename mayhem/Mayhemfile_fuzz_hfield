@@ -1,0 +1,6 @@
+project: savantenvs/coal
+target: fuzz-hfield
+cmds:
+  - cmd: /mayhem/build-fuzz/bin/fuzz_hfield
+    libfuzzer: true
+    timeout: 10

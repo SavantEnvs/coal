@@ -1,0 +1,6 @@
+project: savantenvs/coal
+target: fuzz-convex
+cmds:
+  - cmd: /mayhem/build-fuzz/bin/fuzz_convex
+    libfuzzer: true
+    timeout: 10

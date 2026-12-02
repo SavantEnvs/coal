@@ -1,0 +1,9 @@
+project: savantenvs/coal
+target: fuzz-serialization-text
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-serialization-text/testsuite
+cmds:
+  - cmd: /mayhem/build-fuzz/bin/fuzz_serialization_text
+    libfuzzer: true
+    timeout: 10

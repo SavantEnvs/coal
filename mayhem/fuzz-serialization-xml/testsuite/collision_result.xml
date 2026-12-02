@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<!DOCTYPE boost_serialization>
+<boost_serialization signature="serialization::archive" version="19">
+<value class_id="0" tracking_level="1" version="0" object_id="_0">
+	<base class_id="1" tracking_level="0" version="0">
+		<cached_gjk_guess class_id="2" tracking_level="0" version="0">
+			<data>
+				<item>-5.00000000050000004e-01</item>
+				<item>2.50000020710092765e-11</item>
+				<item>-0.00000000000000000e+00</item>
+			</data>
+		</cached_gjk_guess>
+		<cached_support_func_guess class_id="3" tracking_level="0" version="0">
+			<data>
+				<item>0</item>
+				<item>0</item>
+			</data>
+		</cached_support_func_guess>
+	</base>
+	<contacts class_id="4" tracking_level="0" version="0">
+		<count>1</count>
+		<item_version>0</item_version>
+		<item class_id="5" tracking_level="0" version="0">
+			<b1>-1</b1>
+			<b2>-1</b2>
+			<normal>
+				<data>
+					<item>1.00000000000000000e+00</item>
+					<item>-5.00000041345185452e-11</item>
+					<item>-2.50000153600094024e-21</item>
+				</data>
+			</normal>
+			<nearest_points class_id="6" tracking_level="0" version="0">
+				<elems>
+					<count>2</count>
+					<item>
+						<data>
+							<item>5.00000000000000000e-01</item>
+							<item>-1.25000010348796371e-11</item>
+							<item>-6.25000384062735060e-22</item>
+						</data>
+					</item>
+					<item>
+						<data>
+							<item>-5.00000041370185500e-11</item>
+							<item>1.25000010348796371e-11</item>
+							<item>6.25000384062735060e-22</item>
+						</data>
+					</item>
+				</elems>
+			</nearest_points>
+			<pos>
+				<data>
+					<item>2.49999999974999998e-01</item>
+					<item>0.00000000000000000e+00</item>
+					<item>0.00000000000000000e+00</item>
+				</data>
+			</pos>
+			<penetration_depth>-5.00000000050000004e-01</penetration_depth>
+		</item>
+	</contacts>
+	<distance_lower_bound>-5.00000000050000004e-01</distance_lower_bound>
+	<nearest_points>
+		<elems>
+			<count>2</count>
+			<item>
+				<data>
+					<item>5.00000000000000000e-01</item>
+					<item>-1.25000010348796371e-11</item>
+					<item>-6.25000384062735060e-22</item>
+				</data>
+			</item>
+			<item>
+				<data>
+					<item>-5.00000041370185500e-11</item>
+					<item>1.25000010348796371e-11</item>
+					<item>6.25000384062735060e-22</item>
+				</data>
+			</item>
+		</elems>
+	</nearest_points>
+	<normal>
+		<data>
+			<item>1.00000000000000000e+00</item>
+			<item>-5.00000041345185452e-11</item>
+			<item>-2.50000153600094024e-21</item>
+		</data>
+	</normal>
+</value>
+</boost_serialization>
+

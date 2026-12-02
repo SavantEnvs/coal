@@ -1,0 +1,9 @@
+project: savantenvs/coal
+target: fuzz-octree
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-octree/testsuite
+cmds:
+  - cmd: /mayhem/build-fuzz/bin/fuzz_octree
+    libfuzzer: true
+    timeout: 10

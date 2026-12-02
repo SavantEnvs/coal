@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<!DOCTYPE boost_serialization>
+<boost_serialization signature="serialization::archive" version="19">
+<value class_id="0" tracking_level="1" version="0" object_id="_0">
+	<base class_id="1" tracking_level="0" version="0">
+		<cached_gjk_guess class_id="2" tracking_level="0" version="0">
+			<data>
+				<item>-1.99999999995000000e+00</item>
+				<item>0.00000000000000000e+00</item>
+				<item>0.00000000000000000e+00</item>
+			</data>
+		</cached_gjk_guess>
+		<cached_support_func_guess class_id="3" tracking_level="0" version="0">
+			<data>
+				<item>0</item>
+				<item>0</item>
+			</data>
+		</cached_support_func_guess>
+	</base>
+	<min_distance>1.99999999995000000e+00</min_distance>
+	<nearest_points class_id="4" tracking_level="0" version="0">
+		<elems>
+			<count>2</count>
+			<item>
+				<data>
+					<item>5.00000000000000000e-01</item>
+					<item>0.00000000000000000e+00</item>
+					<item>0.00000000000000000e+00</item>
+				</data>
+			</item>
+			<item>
+				<data>
+					<item>2.49999999995000000e+00</item>
+					<item>0.00000000000000000e+00</item>
+					<item>0.00000000000000000e+00</item>
+				</data>
+			</item>
+		</elems>
+	</nearest_points>
+	<normal>
+		<data>
+			<item>1.00000000000000000e+00</item>
+			<item>0.00000000000000000e+00</item>
+			<item>0.00000000000000000e+00</item>
+		</data>
+	</normal>
+	<b1>-1</b1>
+	<b2>-1</b2>
+</value>
+</boost_serialization>
+

@@ -1,0 +1,9 @@
+project: savantenvs/coal
+target: fuzz-mesh-loader
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-mesh-loader/testsuite
+cmds:
+  - cmd: /mayhem/build-fuzz/bin/fuzz_mesh_loader
+    libfuzzer: true
+    timeout: 10
